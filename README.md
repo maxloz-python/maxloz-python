@@ -1,5 +1,16 @@
-## Hi there 👋
+## Привет👋 Я Макс
 
+Python-разработчик, интересуюсь Backend.
+
+ Мои Hard Skills:
+ - Python, ООП, алгоритмы
+ - Telegram, pyrogram
+ - PyGame
+ - Flask, REST API
+ - SQLite
+## Мои проекты:
+ - https://github.com/maxloz-python/first_repository
+ - 
 <!--
 **maxloz-python/maxloz-python** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
