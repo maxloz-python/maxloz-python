@@ -10,6 +10,7 @@ Python-разработчик, интересуюсь Backend.
  - SQLite
 ## Мои проекты:
  - https://github.com/maxloz-python/first_repository
+ - https://github.com/maxloz-python/first_game/tree/main
  - 
 <!--
 **maxloz-python/maxloz-python** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
